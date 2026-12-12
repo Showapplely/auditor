@@ -44,3 +44,13 @@ def report_docx(sid, owners_json="{}", items="", mask=False):
                                       (lambda r: core.mask_people(r, names)) if mask else None)
         return {"檔名": name, "base64": base64.b64encode(data).decode("ascii")}
     return _json(f)
+
+
+def ai_report_docx(payload_json):
+    """雲端版 AI 量身規則的 Word 報告（內容由瀏覽器整理好；見 airules/report.py）。"""
+    def f():
+        from airules.report import to_docx
+        d = json.loads(payload_json)
+        data = to_docx(d)
+        return {"檔名": d.get("檔名") or "內部控制稽核報告.docx", "base64": base64.b64encode(data).decode("ascii")}
+    return _json(f)

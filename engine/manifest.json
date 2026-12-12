@@ -1,6 +1,11 @@
 {
  "code": [
   "app/backend/ai_settings.py",
+  "app/backend/airules/__init__.py",
+  "app/backend/airules/api.py",
+  "app/backend/airules/data.py",
+  "app/backend/airules/report.py",
+  "app/backend/airules/run.py",
   "app/backend/api_core.py",
   "app/backend/auth.py",
   "app/backend/browser_api.py",

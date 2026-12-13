@@ -18,6 +18,7 @@ OPS = {
     "batches": lambda a: data.plan_batches(int(a["max_chars"])),
     "batch": lambda a: data.batch_text(a["table"], int(a["start"]), int(a["end"])),
     "docs": lambda a: data.docs_text(_files(a["files"])),
+    "detect": lambda a: data.detect(_files(a["files"])),
     "run": lambda a: run.run_rule(a["code"], a.get("chart") or ""),
 }
 

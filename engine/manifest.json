@@ -1,6 +1,5 @@
 {
  "code": [
-  "app/backend/ai_settings.py",
   "app/backend/airules/__init__.py",
   "app/backend/airules/api.py",
   "app/backend/airules/data.py",
@@ -15,7 +14,6 @@
   "app/backend/explore.py",
   "app/backend/guardian/calendar_tw.py",
   "app/backend/guardian/evaluate.py",
-  "app/backend/guardian/loader.py",
   "app/backend/guardian/meta.py",
   "app/backend/guardian/report_excel.py",
   "app/backend/guardian/report_word.py",
@@ -38,10 +36,8 @@
   "app/backend/report/word.py",
   "app/backend/session.py",
   "app/backend/settings.py",
-  "app/backend/settings_store.py",
   "app/backend/simulate.py",
-  "app/backend/version.py",
-  "app/backend/workpapers.py"
+  "app/backend/version.py"
  ],
  "samples": {
   "A_15筆": [
